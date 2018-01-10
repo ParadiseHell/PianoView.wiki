@@ -13,3 +13,7 @@ Add the dependency
 dependencies {
         compile 'com.github.ParadiseHell:PianoView:1.1.0'
 }
+```
+
+### Sample
+[sample](https://github.com/ParadiseHell/PianoView/tree/master/sample)
