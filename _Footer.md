@@ -1,1 +1,1 @@
-[English](https://github.com/ParadiseHell/PianoView/wiki) | [中文](https://github.com/ParadiseHell/PianoView/wiki/首页)
+[English](https://github.com/ParadiseHell/PianoView/wiki)  |  [中文](https://github.com/ParadiseHell/PianoView/wiki/首页)
