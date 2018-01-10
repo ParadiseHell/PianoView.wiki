@@ -1,6 +1,6 @@
-# 如何编写音乐配置文件
+# how make music config file
 
-## 示例
+## Sample
 <pre>
   <code>
     {
@@ -14,16 +14,16 @@
   </code>
 </pre>
 
-## 说明
+## Introdue
 
-#### 配置文件头部
-- tune : 乐谱属于什么调 ( 默认C调 )
-- frequency : 基音的时长 , 单位毫秒 ( 建议乐谱中时长最短的 )
-- name : 乐谱名称 ( 必须 )
-- **注** : 每个属性后面必须有 ';' ( 分号 ) 分割 , 属性部分必须在 '{}' ( 花括号 ) 之间
+#### Config file header
+- tune : What kind of tune does the music belong to ( default : C )
+- frequency : The duration of the shortest musical note
+- name : Name of the music ( 必须 )
+- **Note** : At the end of every property should be a symbol ';' , all the properties should in the symbol　'{}' .
 
-##### 对应关系
-- 0 : 休止符(乐谱中没有音符的部分)
+##### Relationship Map
+- 0 : pause musical note or the part with no musical note
 - 1 : do
 - 2 : re
 - 3 : mi
