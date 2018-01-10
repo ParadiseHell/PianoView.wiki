@@ -1,0 +1,21 @@
+- OnLoadAudioListener : load piano music listener
+   - loadPianoAudioStart
+   - loadPianoAudioError
+     - parameters
+       - e : exception
+   - loadPianoAudioProgress
+     - parameters
+       - progress
+
+- OnPianoAutoPlayListener : auto play (using config file) listener
+   - onPianoAutoPlayStart
+   - onPianoAutoPlayEnd
+
+- OnPianoListener : listener about piano view
+   - onPianoInitFinish
+   - onPianoClick
+     - parameters
+       - type : piano key type（black and white）
+       - voice : piano key voice（DO,RE,MI,FA,SO,LA,SI）
+       - group : the group which the piano key in（white : 9 groups [0-8] ; black : 7 groups [0-6]）
+       - positionOfGroup : the position of the piano key in the group
