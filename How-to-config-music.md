@@ -6,7 +6,7 @@
     {
     	tune:C;
     	frequency:480;
-    	name:小星星;
+    	name: little_star;
     }
     1,1,5,5  | 6,6,5*2  | 4,4,3,3  | 2,2,1*2|
     5,5,4,4  | 3,3,2*2  | 5,5,4,4  | 3,3,2*2|
@@ -19,8 +19,8 @@
 #### Config file header
 - tune : What kind of tune does the music belong to ( default : C )
 - frequency : The duration of the shortest musical note
-- name : Name of the music ( 必须 )
-- **Note** : At the end of every property should be a symbol ';' , all the properties should in the symbol　'{}' .
+- name : Name of the music ( must )
+- **note** : At the end of every property should be a symbol ';' , all the properties should in the symbol　'{}' .
 
 ##### Relationship Map
 - 0 : pause musical note or the part with no musical note
@@ -31,22 +31,22 @@
 - 5 : so
 - 6 : la
 - 7 : si
-- 如果一个音的时长是基音时长的好几倍 , 使用 '*' ( 乘号 ) 加上倍数 ; 示例 1\*2
-- 如果是升调的音 ( 简谱中数字前面有一个 # 号 ) , 使用 H + 数字 ; 示例 H3
--　如果是还原的音 ( 简谱中数字前面有一个类似闪电的符号 ) , 使用 M + 数字 ; 示例 M3
--　如果是降调的音 ( 简谱中数字前面有一个类似 6 的符号 ) , 使用 L + 数字 ; 示例 L3
-- 如果是高8度的音 ( 简谱中数字上方有一点 ) , 使用 HO + 数字 ; 示例 HO3
-- 如果是低8度的音 ( 简谱中数字下方有一点 ) , 使用 LO + 数字 ; 示例 LO3
-- 如果是高8度升调的音 ( 简谱中数字前面有一个 # 号并且上方有一点 ) , 使用 HOH + 数字 ; 示例 HOH3
-- 如果是高8度还原的音 ( 简谱中数字前面有一个类似闪电的符号并且上方有一点 ) , 使用 HOM + 数字 ; 示例 HOM3
-- 如果是高8度降调的音 ( 简谱中数字前面有一个类似 6 的符号并且上方有一点 ) , 使用 HOL + 数字 ; 示例 HOL3
-- 如果是低8度升调的音 ( 简谱中数字前面有一个 # 号并且下方有一点 ) , 使用 LOH + 数字 ; 示例 LOH3
-- 如果是低8度还原的音 ( 简谱中数字前面有一个类似闪电的符号并且下方有一点 ) , 使用 LOM + 数字 ; 示例 LOM3
-- 如果是低8度降调的音 ( 简谱中数字前面有一个类似 6 的符号并且下方有一点 ) , 使用 LOL + 数字 ; 示例 LOL3
+- if a note's duration multi than base duration,please use `note number * multi number` ; sample : 1\*2
+- if a note is upper note,please use `H + note number` ; sample :  H3
+- if a note is restore note,please use `M + note number` ; sample : M3
+- if a note is lower note,please use `L + note number` ; sample : L3
+- if a note is upper 8 note,please use `HO + note number` ; sample : HO3
+- if a note is lower 8 note,please us `LO + note number` ; sample LO3
+- if a note is upper 8 upper note,please use `HOH + note number` ; sample : HOH3
+- if a note is upper 8 restore note,please use `HOM + note number` ; sample : HOM3
+- if a note is upper 8 lower note,please use `HOL + note number` ; sample : HOL3
+- if a note is lower 8 upper note,please use `LOH + note number` ; sample : LOH3
+- if a note is lower 8 restore note,please use `LOM + note number` ; sample : LOM3
+- if a note is lower 8 lower note,please use `LOL + note number` ; sample : LOL3
 
 ##### Other
-- 每个音符 ( 简谱对应每个数字 ) 之间用 ',' ( 逗号 ) 分割
-- 每一小节用 '|' ( 竖线 ) 分割
+- between two notes is a symbol ','
+- between two parts is a symbol '|'
 
 ## Detail Sample
 <pre>
@@ -54,7 +54,7 @@
     {
       tune:C;
       frequency:100;
-      name:野蜂飞舞;
+      name:flight_of_the_bumble_bee;
     }
     
     0*8                                      |  HO3,HOH2,HOM2,HOH1,  HOM1,HO4,HO3,HOH2   |
